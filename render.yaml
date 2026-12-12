@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: care-kerala
+    runtime: docker
+    healthCheckPath: /api/status
+    autoDeploy: false
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: CARE_ADMIN_TOKEN
+        generateValue: true
+      - key: CARE_HOSTS
+        sync: false

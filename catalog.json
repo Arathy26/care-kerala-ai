@@ -1,0 +1,1220 @@
+{
+  "docs": [
+    [
+      "appointment",
+      "Book an outpatient appointment",
+      "ഒപി അപ്പോയിന്റ്മെന്റ്",
+      "Sign in to eHealth Kerala with your existing UHID to start appointment booking.",
+      "നിലവിലുള്ള യുഎച്ച്ഐഡി ഉപയോഗിച്ച് ഇഹെൽത്ത് പോർട്ടലിൽ പ്രവേശിച്ച് അപ്പോയിന്റ്മെന്റ് ബുക്ക് ചെയ്യാം.",
+      "https://ehealth.kerala.gov.in/",
+      "appointment booking outpatient token"
+    ],
+    [
+      "register",
+      "Create a permanent UHID",
+      "സ്ഥിരം യുഎച്ച്ഐഡി എടുക്കാൻ",
+      "The registration page offers UHID creation using Aadhaar. It directs people without an Aadhaar-linked mobile number to hospital reception.",
+      "ആധാർ ഉപയോഗിച്ച് യുഎച്ച്ഐഡി എടുക്കാൻ രജിസ്ട്രേഷൻ പേജ് തുറക്കാം. ആധാറുമായി ഫോൺ നമ്പർ ബന്ധിപ്പിച്ചിട്ടില്ലെങ്കിൽ ആശുപത്രി റിസപ്ഷനുമായി ബന്ധപ്പെടാൻ പോർട്ടൽ നിർദേശിക്കുന്നു.",
+      "https://ehealth.kerala.gov.in/portal/",
+      "register registration create health identifier UHID aadhaar"
+    ],
+    [
+      "password",
+      "Reset portal password",
+      "പാസ്‌വേഡ് മാറ്റാൻ",
+      "The login portal provides password reset using a UHID and mobile verification.",
+      "യുഎച്ച്ഐഡിയും മൊബൈൽ സ്ഥിരീകരണവും ഉപയോഗിച്ച് പോർട്ടലിലെ പാസ്‌വേഡ് മാറ്റാം.",
+      "https://ehealth.kerala.gov.in/portal/",
+      "password reset forgotten login"
+    ],
+    [
+      "disha",
+      "Contact the eHealth help desk",
+      "ഇഹെൽത്ത് സഹായകേന്ദ്രം",
+      "The eHealth site lists DISHA at 1056 for questions and clarifications.",
+      "ഇഹെൽത്ത് സംശയങ്ങൾക്ക് ദിശയുടെ 1056 എന്ന നമ്പർ പോർട്ടലിൽ നൽകിയിട്ടുണ്ട്.",
+      "https://ehealth.kerala.gov.in/",
+      "helpline contact disha help telephone"
+    ],
+    [
+      "kasp",
+      "Find the KASP hospital counter",
+      "കാസ്പ് കൗണ്ടർ",
+      "The Kerala State Health Agency FAQ directs beneficiaries to the AB PM-JAY–KASP counter at the hospital to check benefits under the package.",
+      "പാക്കേജിലെ ആനുകൂല്യങ്ങൾ പരിശോധിക്കാൻ ആശുപത്രിയിലെ കാസ്പ് കൗണ്ടറിനെ സമീപിക്കാമെന്ന് സംസ്ഥാന ആരോഗ്യ ഏജൻസിയുടെ പതിവുചോദ്യങ്ങളിൽ പറയുന്നു.",
+      "https://sha.kerala.gov.in/?page_id=1129",
+      "kasp insurance counter benefits package karunya"
+    ],
+    [
+      "records",
+      "Read about linked health records",
+      "ആരോഗ്യ രേഖകൾ",
+      "The Kerala ABDM page describes longitudinal records including lab reports, treatment details and discharge summaries.",
+      "ലാബ് റിപ്പോർട്ടുകളും ചികിത്സാ വിവരങ്ങളും ഡിസ്ചാർജ് സംഗ്രഹങ്ങളും ഉൾപ്പെടുന്ന ആരോഗ്യ രേഖകളെക്കുറിച്ച് എബിഡിഎം പേജ് വിശദീകരിക്കുന്നു.",
+      "https://www.ehealth.kerala.gov.in/abdm",
+      "records report lab discharge history"
+    ],
+    [
+      "directory",
+      "Find the Ernakulam district facility directory",
+      "എറണാകുളം ജില്ലയിലെ ആശുപത്രികൾ",
+      "The district health page lists general hospitals, the district hospital and links to health centre lists.",
+      "ജനറൽ ആശുപത്രികൾ, ജില്ലാ ആശുപത്രി, ആരോഗ്യകേന്ദ്രങ്ങളുടെ പട്ടിക എന്നിവ ജില്ലാ ആരോഗ്യ പേജിൽ കാണാം.",
+      "https://ernakulam.nic.in/en/health/",
+      "directory facilities ernakulam list hospitals"
+    ],
+    [
+      "token",
+      "Choose a hospital and OP token",
+      "ആശുപത്രിയും ഒപി ടോക്കണും തിരഞ്ഞെടുക്കാം",
+      "Choose the district, hospital, department and date. The booking service then shows available tokens.",
+      "ജില്ല, ആശുപത്രി, വിഭാഗം, തീയതി എന്നിവ തിരഞ്ഞെടുത്ത ശേഷം ലഭ്യമായ ടോക്കണുകളിൽ ഒന്ന് എടുക്കാം.",
+      "https://aichatbot.kdisc.kerala.gov.in/",
+      "select date department slot token"
+    ],
+    [
+      "card",
+      "Download your eHealth ID card",
+      "ഇഹെൽത്ത് കാർഡ് ഡൗൺലോഡ് ചെയ്യാൻ",
+      "Open the K-DISC eHealth assistant, sign in with your existing ID and use the card download option.",
+      "കെ-ഡിസ്‌ക് ഇഹെൽത്ത് അസിസ്റ്റന്റിൽ നിലവിലെ ഐഡി ഉപയോഗിച്ച് പ്രവേശിച്ച് കാർഡ് ഡൗൺലോഡ് ചെയ്യാം.",
+      "https://aichatbot.kdisc.kerala.gov.in/",
+      "download card print"
+    ],
+    [
+      "mobile",
+      "Link a mobile number to a UHID",
+      "മൊബൈൽ നമ്പർ ബന്ധിപ്പിക്കാൻ",
+      "Open the eHealth portal and choose the option to create a UHID or link a mobile number. Follow the identity verification prompts there.",
+      "ഇഹെൽത്ത് പോർട്ടലിലെ യുഎച്ച്ഐഡി സൃഷ്ടിക്കൽ അല്ലെങ്കിൽ മൊബൈൽ നമ്പർ ബന്ധിപ്പിക്കൽ എന്ന ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക. പോർട്ടലിൽ തിരിച്ചറിയൽ സ്ഥിരീകരിക്കുക.",
+      "https://ehealth.kerala.gov.in/portal/",
+      "link mobile phone number"
+    ],
+    [
+      "assistant",
+      "Use eHealth in Malayalam",
+      "മലയാളത്തിൽ ഇഹെൽത്ത് ഉപയോഗിക്കാൻ",
+      "The K-DISC eHealth assistant supports English and Malayalam. Open the assistant and choose Get Started.",
+      "കെ-ഡിസ്‌ക് ഇഹെൽത്ത് അസിസ്റ്റന്റിൽ മലയാളവും ഇംഗ്ലീഷും ഉപയോഗിക്കാം. Get Started തിരഞ്ഞെടുത്ത് തുടങ്ങാം.",
+      "https://aichatbot.kdisc.kerala.gov.in/",
+      "chatbot Malayalam assistant"
+    ]
+  ],
+  "hospitals": [
+    {
+      "id": "gh",
+      "name": "General Hospital, Ernakulam",
+      "area": "Kochi",
+      "source": "https://ernakulam.nic.in/en/health/",
+      "services": {
+        "dental": "https://generalhospitalernakulam.in/service/dental/",
+        "heart": "https://generalhospitalernakulam.in/departments_new/",
+        "eye": "https://generalhospitalernakulam.in/departments_new/",
+        "emergency": "https://generalhospitalernakulam.in/departments_new/",
+        "lab": "https://generalhospitalernakulam.in/departments_new/",
+        "kidney": "https://generalhospitalernakulam.in/departments_new/",
+        "rehab": "https://generalhospitalernakulam.in/departments_new/",
+        "dialysis": "https://generalhospitalernakulam.in/service/nephrology/",
+        "physio": "https://generalhospitalernakulam.in/service/physical-medicine-rehabilitation/",
+        "thyroid": "https://generalhospitalernakulam.in/diagnostic-laboratory-services/",
+        "newborn": "https://generalhospitalernakulam.in/diagnostic-laboratory-services/",
+        "histology": "https://generalhospitalernakulam.in/diagnostic-laboratory-services/",
+        "coronary": "https://generalhospitalernakulam.in/diagnostic-laboratory-services/"
+      },
+      "aliases": "general hospital ernakulam|എറണാകുളം ജനറൽ ആശുപത്രി|gh ernakulam",
+      "district": "Ernakulam",
+      "kind": "hospital",
+      "coords": [
+        9.9722768,
+        76.2813966
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "raj",
+      "name": "Rajagiri Hospital",
+      "area": "Aluva",
+      "source": "https://www.rajagirihospital.com/Departments",
+      "services": {
+        "heart": "https://www.rajagirihospital.com/Departments",
+        "eye": "https://www.rajagirihospital.com/Departments",
+        "kidney": "https://www.rajagirihospital.com/Departments",
+        "rehab": "https://www.rajagirihospital.com/Departments",
+        "lab": "https://www.rajagirihospital.com/Departments",
+        "scan": "https://www.rajagirihospital.com/Departments",
+        "emergency": "https://www.rajagirihospital.com/clinical-services",
+        "physio": "https://patientportal.rajagirihospital.com/",
+        "dental": "https://patientportal.rajagirihospital.com/"
+      },
+      "aliases": "rajagiri|രാജഗിരി",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "amrita",
+      "name": "Amrita Hospital",
+      "area": "Kochi",
+      "source": "https://www.amritahospitals.org/kochi/departments",
+      "services": {
+        "physio": "https://www.amritahospitals.org/kochi/department/speciality-departments/physical-medicine-and-rehabilitation",
+        "rehab": "https://www.amritahospitals.org/kochi/department/speciality-departments/physical-medicine-and-rehabilitation",
+        "heart": "https://www.amritahospitals.org/kochi/departments"
+      },
+      "aliases": "amrita|amritha|അമൃത|ponekkara",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "lf",
+      "name": "Little Flower Hospital",
+      "area": "Angamaly",
+      "source": "https://ernakulam.nic.in/en/public-utility-category/hospitals/page/2/",
+      "services": {
+        "eye": "https://lfhospital.org/departments/",
+        "kidney": "https://lfhospital.org/departments/",
+        "physio": "https://lfhospital.org/departments/",
+        "scan": "https://lfhospital.org/departments/"
+      },
+      "aliases": "little flower|ലിറ്റിൽ ഫ്ലവർ|lf hospital",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "med",
+      "name": "Medical Trust Hospital",
+      "area": "Kochi",
+      "source": "https://www.medicaltrusthospital.com/public/emergency-services",
+      "services": {
+        "dental": "https://www.medicaltrusthospital.com/department-detail/oral-maxillofacial-dental-surgery",
+        "dialysis": "https://www.medicaltrusthospital.com/department-detail/nephrology",
+        "kidney": "https://www.medicaltrusthospital.com/department-detail/nephrology",
+        "eye": "https://www.medicaltrusthospital.com/department-detail/nephrology",
+        "heart": "https://www.medicaltrusthospital.com/department-detail/nephrology",
+        "lab": "https://www.medicaltrusthospital.com/department-detail/nephrology",
+        "scan": "https://www.medicaltrusthospital.com/department-detail/nephrology",
+        "emergency": "https://www.medicaltrusthospital.com/public/emergency-services",
+        "physio": "https://www.medicaltrusthospital.com/public/news-detail/reviva-physiotherapy-rehabilitation-centre-at-medical-trust-hospital-kochi",
+        "rehab": "https://www.medicaltrusthospital.com/public/news-detail/reviva-physiotherapy-rehabilitation-centre-at-medical-trust-hospital-kochi"
+      },
+      "aliases": "medical trust|മെഡിക്കൽ ട്രസ്റ്റ്",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "aster",
+      "name": "Aster Medcity",
+      "area": "Kochi",
+      "source": "https://www.asterhospitals.in/aster-medcity-kochi/nephrology-urology",
+      "services": {
+        "physio": "https://www.asterhospitals.in/hospitals/aster-medcity-kochi/services/physiotherapy-rehabilitation",
+        "rehab": "https://www.asterhospitals.in/hospitals/aster-medcity-kochi/services/physiotherapy-rehabilitation",
+        "dialysis": "https://www.asterhospitals.in/aster-medcity-kochi/nephrology-urology",
+        "kidney": "https://www.asterhospitals.in/aster-medcity-kochi/nephrology-urology"
+      },
+      "aliases": "aster|medcity|ആസ്റ്റർ",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "lourdes",
+      "name": "Lourdes Hospital",
+      "area": "Kochi",
+      "source": "https://ernakulam.nic.in/en/public-utility-category/hospitals/page/2/",
+      "services": {
+        "physio": "https://www.lourdeshospital.in/hospital-timings",
+        "heart": "https://www.lourdeshospital.in/departments/cardiology"
+      },
+      "aliases": "lourdes|ലൂർദ്|pachalam",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "aluva",
+      "name": "District Hospital, Aluva",
+      "area": "Aluva",
+      "source": "https://ernakulam.nic.in/en/health/",
+      "services": {},
+      "aliases": "district hospital aluva|aluva district hospital|ആലുവ ജില്ലാ ആശുപത്രി",
+      "district": "Ernakulam",
+      "kind": "hospital",
+      "coords": [
+        10.1052066,
+        76.3555833
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "matta",
+      "name": "Women and Children Speciality Hospital",
+      "area": "Mattancherry",
+      "source": "https://ernakulam.nic.in/en/health/",
+      "services": {},
+      "aliases": "women and children|സ്ത്രീകളുടെയും കുട്ടികളുടെയും",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "muv",
+      "name": "General Hospital, Muvattupuzha",
+      "area": "Muvattupuzha",
+      "source": "https://ernakulam.nic.in/en/health/",
+      "services": {},
+      "aliases": "general hospital muvattupuzha|general hospital moovattupuzha",
+      "district": "Ernakulam",
+      "kind": "hospital",
+      "coords": [
+        9.9793597,
+        76.5805796
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "luke",
+      "name": "Luke Memorial Hospital",
+      "area": "Perumbavoor",
+      "source": "https://ernakulam.nic.in/en/public-utility-category/hospitals/page/2/",
+      "services": {},
+      "aliases": "luke memorial|ലൂക്ക്",
+      "district": "Ernakulam",
+      "kind": "hospital"
+    },
+    {
+      "id": "dhs0",
+      "name": "District Hospital, Peroorkada",
+      "area": "Peroorkada",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital peroorkada",
+      "district": "Thiruvananthapuram",
+      "kind": "hospital",
+      "coords": [
+        8.5353544,
+        76.9673732
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs1",
+      "name": "District Hospital, Nedumangad",
+      "area": "Nedumangad",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital nedumangad",
+      "district": "Thiruvananthapuram",
+      "kind": "hospital",
+      "coords": [
+        8.603774,
+        77.0008022
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs2",
+      "name": "District Hospital, Kollam",
+      "area": "Kollam",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital kollam",
+      "district": "Kollam",
+      "kind": "hospital",
+      "coords": [
+        8.8880171,
+        76.5846879
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs3",
+      "name": "District Hospital, Kozhencherry",
+      "area": "Kozhencherry",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital kozhencherry",
+      "district": "Pathanamthitta",
+      "kind": "hospital",
+      "coords": [
+        9.3356364,
+        76.7063591
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs4",
+      "name": "District Hospital, Mavelikara",
+      "area": "Mavelikara",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital mavelikara",
+      "district": "Alappuzha",
+      "kind": "hospital",
+      "coords": [
+        9.2559616,
+        76.5516494
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs5",
+      "name": "District Hospital, Chengannur",
+      "area": "Chengannur",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital chengannur",
+      "district": "Alappuzha",
+      "kind": "hospital",
+      "coords": [
+        9.3285603,
+        76.6165824
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs6",
+      "name": "District Hospital, Idukki",
+      "area": "Idukki",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital idukki",
+      "district": "Idukki",
+      "kind": "hospital",
+      "coords": [
+        9.8537728,
+        76.9389028
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs7",
+      "name": "District Hospital, Thodupuzha",
+      "area": "Thodupuzha",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital thodupuzha",
+      "district": "Idukki",
+      "kind": "hospital",
+      "coords": [
+        9.9001388,
+        76.7266153
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs9",
+      "name": "District Hospital, Wadakkanchery",
+      "area": "Wadakkanchery",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital wadakkanchery",
+      "district": "Thrissur",
+      "kind": "hospital",
+      "coords": [
+        10.6655614,
+        76.2525185
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs10",
+      "name": "District Hospital, Palakkad",
+      "area": "Palakkad",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital palakkad",
+      "district": "Palakkad",
+      "kind": "hospital",
+      "coords": [
+        10.7680087,
+        76.6583995
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs11",
+      "name": "District Hospital, Tirur",
+      "area": "Tirur",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital tirur",
+      "district": "Malappuram",
+      "kind": "hospital",
+      "coords": [
+        10.9118666,
+        75.9226716
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs12",
+      "name": "District Hospital, Perinthalmanna",
+      "area": "Perinthalmanna",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital perinthalmanna",
+      "district": "Malappuram",
+      "kind": "hospital",
+      "coords": [
+        10.9745721,
+        76.2322311
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs13",
+      "name": "District Hospital, Nilambur",
+      "area": "Nilambur",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital nilambur",
+      "district": "Malappuram",
+      "kind": "hospital",
+      "coords": [
+        11.2764809,
+        76.2223146
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs14",
+      "name": "District Hospital, Vatakara",
+      "area": "Vatakara",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital vatakara",
+      "district": "Kozhikode",
+      "kind": "hospital",
+      "coords": [
+        11.59933,
+        75.59659
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs15",
+      "name": "District Hospital, Mananthavady",
+      "area": "Mananthavady",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital mananthavady",
+      "district": "Wayanad",
+      "kind": "hospital",
+      "coords": [
+        11.8004688,
+        76.0020462
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs16",
+      "name": "District Hospital, Kannur",
+      "area": "Kannur",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital kannur",
+      "district": "Kannur",
+      "kind": "hospital",
+      "coords": [
+        11.8606711,
+        75.3720299
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs17",
+      "name": "District Hospital, Kanhangad",
+      "area": "Kanhangad",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9",
+      "services": {},
+      "aliases": "district hospital kanhangad",
+      "district": "Kasaragod",
+      "kind": "hospital",
+      "coords": [
+        12.3147,
+        75.1051
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=9"
+    },
+    {
+      "id": "dhs18",
+      "name": "General Hospital, Thiruvananthapuram",
+      "area": "Thiruvananthapuram",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "kind": "hospital",
+      "coords": [
+        8.4998918,
+        76.9433242
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs19",
+      "name": "General Hospital, Neyyattinkara",
+      "area": "Neyyattinkara",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital neyyattinkara",
+      "district": "Thiruvananthapuram",
+      "kind": "hospital",
+      "coords": [
+        8.4065987,
+        77.0855838
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs20",
+      "name": "General Hospital, Pathanamthitta",
+      "area": "Pathanamthitta",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital pathanamthitta",
+      "district": "Pathanamthitta",
+      "kind": "hospital",
+      "coords": [
+        9.2664487,
+        76.7819347
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs21",
+      "name": "General Hospital, Adoor",
+      "area": "Adoor",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital adoor",
+      "district": "Pathanamthitta",
+      "kind": "hospital",
+      "coords": [
+        9.1568031,
+        76.7307354
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs22",
+      "name": "General Hospital, Alappuzha",
+      "area": "Alappuzha",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital alappuzha",
+      "district": "Alappuzha",
+      "kind": "hospital",
+      "coords": [
+        9.49048,
+        76.3402266
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs23",
+      "name": "General Hospital, Kottayam",
+      "area": "Kottayam",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital kottayam",
+      "district": "Kottayam",
+      "kind": "hospital",
+      "coords": [
+        9.5897182,
+        76.5265482
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs24",
+      "name": "General Hospital, Pala",
+      "area": "Pala",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital pala",
+      "district": "Kottayam",
+      "kind": "hospital",
+      "coords": [
+        9.7114407,
+        76.680751
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs25",
+      "name": "General Hospital, Changanacherry",
+      "area": "Changanacherry",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital changanacherry",
+      "district": "Kottayam",
+      "kind": "hospital",
+      "coords": [
+        9.4450002,
+        76.5386222
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs26",
+      "name": "General Hospital, Kanjirappally",
+      "area": "Kanjirappally",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital kanjirappally",
+      "district": "Kottayam",
+      "kind": "hospital",
+      "coords": [
+        9.5597059,
+        76.7797893
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs29",
+      "name": "General Hospital, Thrissur",
+      "area": "Thrissur",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital thrissur",
+      "district": "Thrissur",
+      "kind": "hospital",
+      "coords": [
+        10.5229494,
+        76.217191
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs30",
+      "name": "General Hospital, Irinjalakuda",
+      "area": "Irinjalakuda",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital irinjalakuda",
+      "district": "Thrissur",
+      "kind": "hospital",
+      "coords": [
+        10.3473113,
+        76.2176183
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs31",
+      "name": "General Hospital, Manjeri",
+      "area": "Manjeri",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital manjeri",
+      "district": "Malappuram",
+      "kind": "hospital",
+      "coords": [
+        11.1178,
+        76.1223
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs32",
+      "name": "General Hospital, Kozhikode",
+      "area": "Kozhikode",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital kozhikode",
+      "district": "Kozhikode",
+      "kind": "hospital",
+      "coords": [
+        11.25751,
+        75.77319
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs33",
+      "name": "General Hospital, Kalpetta",
+      "area": "Kalpetta",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital kalpetta",
+      "district": "Wayanad",
+      "kind": "hospital",
+      "coords": [
+        11.6334063,
+        76.0894675
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs34",
+      "name": "General Hospital, Thalassery",
+      "area": "Thalassery",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital thalassery",
+      "district": "Kannur",
+      "kind": "hospital",
+      "coords": [
+        11.7482268,
+        75.4878218
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "dhs35",
+      "name": "General Hospital, Kasaragod",
+      "area": "Kasaragod",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11",
+      "services": {},
+      "aliases": "general hospital kasaragod",
+      "district": "Kasaragod",
+      "kind": "hospital",
+      "coords": [
+        12.503013,
+        74.991813
+      ],
+      "geoSource": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=11"
+    },
+    {
+      "id": "lab0",
+      "name": "State Public Health Laboratory, Thiruvananthapuram",
+      "area": "Thiruvananthapuram",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "kind": "lab"
+    },
+    {
+      "id": "lab1",
+      "name": "District Public Health Laboratory, Kollam",
+      "area": "Kollam",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab kollam",
+      "district": "Kollam",
+      "kind": "lab"
+    },
+    {
+      "id": "lab2",
+      "name": "Regional Public Health Laboratory, Pathanamthitta",
+      "area": "Kozhencherry",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab pathanamthitta",
+      "district": "Pathanamthitta",
+      "kind": "lab"
+    },
+    {
+      "id": "lab3",
+      "name": "District Public Health Laboratory, Alappuzha",
+      "area": "Alappuzha",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab alappuzha",
+      "district": "Alappuzha",
+      "kind": "lab"
+    },
+    {
+      "id": "lab4",
+      "name": "Regional Public Health Laboratory, Ernakulam",
+      "area": "Kochi",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab ernakulam",
+      "district": "Ernakulam",
+      "kind": "lab"
+    },
+    {
+      "id": "lab5",
+      "name": "District Public Health Laboratory, Malappuram",
+      "area": "Malappuram",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab malappuram",
+      "district": "Malappuram",
+      "kind": "lab"
+    },
+    {
+      "id": "lab6",
+      "name": "Regional Public Health Laboratory, Kozhikode",
+      "area": "Kozhikode",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab kozhikode",
+      "district": "Kozhikode",
+      "kind": "lab"
+    },
+    {
+      "id": "lab7",
+      "name": "District Public Health Laboratory, Wayanad",
+      "area": "Sulthan-Bathery",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab wayanad",
+      "district": "Wayanad",
+      "kind": "lab"
+    },
+    {
+      "id": "lab8",
+      "name": "Regional Public Health Laboratory, Kannur",
+      "area": "Kannur",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab kannur",
+      "district": "Kannur",
+      "kind": "lab"
+    },
+    {
+      "id": "lab9",
+      "name": "Integrated Public Health Laboratory, Kasaragod",
+      "area": "Kasaragod",
+      "source": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107",
+      "services": {
+        "lab": "https://dhs.kerala.gov.in/wp-content/uploads/2025/04/List-of-Modern-Medicine-Institutions-2024-25.pdf#page=107"
+      },
+      "aliases": "public health lab kasaragod",
+      "district": "Kasaragod",
+      "kind": "lab"
+    }
+  ],
+  "training": {
+    "appointment": "book appointment|outpatient appointment|op booking|doctor appointment|ബുക്ക് ചെയ്യാൻ|ഒപി ബുക്കിംഗ്|അപ്പോയിന്റ്മെന്റ്|ഒപി ടിക്കറ്റ്|op book cheyyan|doctor booking|op ticket|appointment edukkan|op token|ടോക്കൺ",
+    "register": "create uhid|new uhid|registration|register ehealth|health id registration|യുഎച്ച്ഐഡി രജിസ്ട്രേഷൻ|പുതിയ യുഎച്ച്ഐഡി|ആധാർ|puthiya uhid|puthiya health id|register cheyyan|aadhaar|uhid undakkan",
+    "password": "reset password|forgot password|password|login forgotten|പാസ്‌വേഡ് മറന്നു|പാസ്വേഡ്|പാസ്‌വേഡ്|പാസ് വേർഡ്|password marannu|password maattan|passward reset",
+    "disha": "disha number|disha|helpline|help desk|call centre|1056|ദിശ|സഹായ നമ്പർ|സഹായകേന്ദ്രം|ഹെൽപ് ലൈൻ|disha vilikkan|sahaya number|ehealth contact",
+    "kasp": "kasp|karunya|insurance counter|insurance benefits|pmjay|കാരുണ്യ|കാസ്പ്|ഇൻഷുറൻസ്|ഇന്‍ഷുറന്‍സ്|കൗണ്ടർ|karunya counter|kasp anukoolyam",
+    "records": "lab reports|lab result|medical records|health records|discharge summary|രേഖകൾ|ലാബ് റിപ്പോർട്ട്|പരിശോധനാഫലം|ഡിസ്ചാർജ്|lab phalam|lab report evide|lab result kaanan|report download",
+    "directory": "hospital list|district directory|health centres|hospital directory|ആശുപത്രികളുടെ പട്ടിക|ആരോഗ്യ കേന്ദ്രങ്ങൾ|ആശുപത്രി ലിസ്റ്റ്|asupathrikal list|ashupathri pattika",
+    "token": "select date|choose department|available slot|choose token|booking date|തീയതി|വിഭാഗം തിരഞ്ഞെടുക്കുക|ടോക്കൺ തിരഞ്ഞെടുക്കാൻ|date select cheyyan|slot edukkan|department select",
+    "card": "download health card|download uhid card|print uhid|id card download|കാർഡ് ഡൗൺലോഡ്|കാർഡ് പ്രിന്റ്|കാർഡ് എടുക്കാൻ|card print cheyyan|uhid download",
+    "mobile": "link mobile|change phone number|link phone|mobile number update|മൊബൈൽ നമ്പർ|ഫോൺ നമ്പർ ബന്ധിപ്പിക്കാൻ|നമ്പർ മാറ്റാൻ|mobile link cheyyan|phone number maattan",
+    "assistant": "malayalam chatbot|ehealth assistant|chat in malayalam|മലയാളത്തിൽ ചാറ്റ്|മലയാളം ചാറ്റ്ബോട്ട്|മലയാളത്തിൽ സഹായം|malayalathil chat|malayalam help",
+    "physio": "physio|physical therapy|physiotherapy|fisio|ഫിസിയോ|ഫിസിയൊ|ഫിസിയോതെറാപ്പി|ഫിസിക്കൽ തെറാപ്പി|physiotherapi|fisiyotherapy",
+    "rehab": "rehab|rehabilitation|physical medicine|പുനരധിവാസം|പുനരധിവാസ|റീഹാബ്|punaradhivasam",
+    "heart": "cardiology|cardiologist|heart|cardiac|ഹൃദയ|ഹൃദ്രോഗ|കാർഡിയോളജി|ഹാർട്ട്|hridaya|hrudaya",
+    "eye": "eye care|eye hospital|eyes|ophthalmology|eye|vision care|നേത്ര|കണ്ണ്|കണ്ണിന്റെ|കണ്ണാശുപത്രി|കണ്ണു|kannu|kanninu|kanninte|nethra",
+    "kidney": "nephrology|kidney|renal|വൃക്ക|നെഫ്രോളജി|കിഡ്നി|vrikka|kidni",
+    "dialysis": "dialysis|haemodialysis|ഡയാലിസിസ്|ഡയാലിസിസ് കേന്ദ്രം|ഡയാലിസിസ് സൗകര്യം|dayalisis|dialisis",
+    "emergency": "emergency|trauma|casualty|അത്യാഹിത|എമർജൻസി|കാഷ്വാലിറ്റി|അടിയന്തര|athyahitha",
+    "lab": "lab|laboratory|laboratories|ലാബ്|ലബോറട്ടറി|ലാബുള്ള|lab ulla",
+    "dental": "dental|dentist|dentistry|പല്ല്|ദന്ത|pallu",
+    "scan": "radiology|imaging department|റേഡിയോളജി|ഇമേജിംഗ്|radioloji",
+    "wheel": "wheelchair|wheel chair|wheelchair access|വീൽചെയർ|വീൽ ചെയർ|വീൽചെയര്‍|wheelcheir",
+    "thyroid": "thyroid|thyroid test|തൈറോയ്ഡ്|thyroid profile",
+    "newborn": "newborn screening|neonatal screening|നവജാത ശിശു സ്ക്രീനിംഗ്",
+    "histology": "histopathology|histology|ഹിസ്റ്റോപാത്തോളജി",
+    "coronary": "coronary profile|കൊറോണറി പ്രൊഫൈൽ"
+  },
+  "serviceNames": {
+    "physio": [
+      "Physiotherapy",
+      "ഫിസിയോതെറാപ്പി"
+    ],
+    "rehab": [
+      "Rehabilitation",
+      "പുനരധിവാസം"
+    ],
+    "heart": [
+      "Cardiology",
+      "ഹൃദ്രോഗ വിഭാഗം"
+    ],
+    "eye": [
+      "Eye care",
+      "നേത്രരോഗ വിഭാഗം"
+    ],
+    "dialysis": [
+      "Dialysis",
+      "ഡയാലിസിസ്"
+    ],
+    "kidney": [
+      "Nephrology",
+      "വൃക്കരോഗ വിഭാഗം"
+    ],
+    "lab": [
+      "Laboratory",
+      "ലാബ്"
+    ],
+    "emergency": [
+      "Emergency care",
+      "അത്യാഹിത വിഭാഗം"
+    ],
+    "dental": [
+      "Dentistry",
+      "ദന്തചികിത്സ"
+    ],
+    "scan": [
+      "Radiology",
+      "റേഡിയോളജി"
+    ],
+    "wheel": [
+      "Wheelchair access",
+      "വീൽചെയർ സൗകര്യം"
+    ],
+    "thyroid": [
+      "Thyroid profile",
+      "തൈറോയ്ഡ് പ്രൊഫൈൽ"
+    ],
+    "newborn": [
+      "Newborn screening",
+      "നവജാത ശിശു സ്ക്രീനിംഗ്"
+    ],
+    "histology": [
+      "Histopathology",
+      "ഹിസ്റ്റോപാത്തോളജി"
+    ],
+    "coronary": [
+      "Coronary profile",
+      "കൊറോണറി പ്രൊഫൈൽ"
+    ]
+  },
+  "tests": [
+    {
+      "query": "How can I get an outpatient appointment online?",
+      "language": "English",
+      "expected": "appointment",
+      "baseline": "appointment",
+      "result": "appointment"
+    },
+    {
+      "query": "ഒപി ബുക്കിംഗ് എങ്ങനെ ചെയ്യാം?",
+      "language": "മലയാളം",
+      "expected": "appointment",
+      "baseline": "",
+      "result": "appointment"
+    },
+    {
+      "query": "OP ticket engane edukkum?",
+      "language": "Manglish",
+      "expected": "appointment",
+      "baseline": "",
+      "result": "appointment"
+    },
+    {
+      "query": "Can I register a new UHID?",
+      "language": "English",
+      "expected": "register",
+      "baseline": "register",
+      "result": "register"
+    },
+    {
+      "query": "പുതിയ യുഎച്ച്ഐഡി എവിടെ ലഭിക്കും?",
+      "language": "മലയാളം",
+      "expected": "register",
+      "baseline": "",
+      "result": "register"
+    },
+    {
+      "query": "puthiya health id engane kittum",
+      "language": "Manglish",
+      "expected": "register",
+      "baseline": "register",
+      "result": "register"
+    },
+    {
+      "query": "Where can I reset a forgotten password?",
+      "language": "English",
+      "expected": "password",
+      "baseline": "password",
+      "result": "password"
+    },
+    {
+      "query": "എന്റെ പാസ്‌വേഡ് മറന്നുപോയി",
+      "language": "മലയാളം",
+      "expected": "password",
+      "baseline": "",
+      "result": "password"
+    },
+    {
+      "query": "ente password marannu poyi",
+      "language": "Manglish",
+      "expected": "password",
+      "baseline": "password",
+      "result": "password"
+    },
+    {
+      "query": "Is there an eHealth helpline?",
+      "language": "English",
+      "expected": "disha",
+      "baseline": "disha",
+      "result": "disha"
+    },
+    {
+      "query": "ദിശയുടെ ഫോൺ നമ്പർ പറയാമോ",
+      "language": "മലയാളം",
+      "expected": "disha",
+      "baseline": "",
+      "result": "disha"
+    },
+    {
+      "query": "disha vilikkan ethra aanu",
+      "language": "Manglish",
+      "expected": "disha",
+      "baseline": "disha",
+      "result": "disha"
+    },
+    {
+      "query": "What does the insurance counter do?",
+      "language": "English",
+      "expected": "kasp",
+      "baseline": "kasp",
+      "result": "kasp"
+    },
+    {
+      "query": "കാരുണ്യ പദ്ധതിയുടെ കൗണ്ടർ എവിടെയാണ്?",
+      "language": "മലയാളം",
+      "expected": "kasp",
+      "baseline": "",
+      "result": "kasp"
+    },
+    {
+      "query": "kasp counter evide aanu",
+      "language": "Manglish",
+      "expected": "kasp",
+      "baseline": "kasp",
+      "result": "kasp"
+    },
+    {
+      "query": "Where are my lab reports stored?",
+      "language": "English",
+      "expected": "records",
+      "baseline": "records",
+      "result": "records"
+    },
+    {
+      "query": "ലാബ് റിപ്പോർട്ട് എവിടെ കാണാം",
+      "language": "മലയാളം",
+      "expected": "records",
+      "baseline": "",
+      "result": "records"
+    },
+    {
+      "query": "ente lab result engane nokkam",
+      "language": "Manglish",
+      "expected": "records",
+      "baseline": "records",
+      "result": "records"
+    },
+    {
+      "query": "Where is the district hospital directory?",
+      "language": "English",
+      "expected": "directory",
+      "baseline": "directory",
+      "result": "directory"
+    },
+    {
+      "query": "ആശുപത്രികളുടെ പട്ടിക കിട്ടുമോ",
+      "language": "മലയാളം",
+      "expected": "directory",
+      "baseline": "",
+      "result": "directory"
+    },
+    {
+      "query": "ernakulam ashupathri pattika venam",
+      "language": "Manglish",
+      "expected": "directory",
+      "baseline": "directory",
+      "result": ""
+    },
+    {
+      "query": "How can I choose a booking date?",
+      "language": "English",
+      "expected": "token",
+      "baseline": "token",
+      "result": "token"
+    },
+    {
+      "query": "തീയതി എങ്ങനെ തിരഞ്ഞെടുക്കാം?",
+      "language": "മലയാളം",
+      "expected": "token",
+      "baseline": "",
+      "result": "token"
+    },
+    {
+      "query": "department select engane cheyyum",
+      "language": "Manglish",
+      "expected": "token",
+      "baseline": "token",
+      "result": "token"
+    },
+    {
+      "query": "How do I print UHID details?",
+      "language": "English",
+      "expected": "card",
+      "baseline": "register",
+      "result": "card"
+    },
+    {
+      "query": "കാർഡ് ഡൗൺലോഡ് എങ്ങനെ ചെയ്യും?",
+      "language": "മലയാളം",
+      "expected": "card",
+      "baseline": "",
+      "result": "card"
+    },
+    {
+      "query": "uhid download cheyyan entha vazhi",
+      "language": "Manglish",
+      "expected": "card",
+      "baseline": "register",
+      "result": "card"
+    },
+    {
+      "query": "Where can I link my mobile number?",
+      "language": "English",
+      "expected": "mobile",
+      "baseline": "mobile",
+      "result": "mobile"
+    },
+    {
+      "query": "മൊബൈൽ നമ്പർ എങ്ങനെ ചേർക്കാം?",
+      "language": "മലയാളം",
+      "expected": "mobile",
+      "baseline": "",
+      "result": "mobile"
+    },
+    {
+      "query": "phone number maattan pattumo",
+      "language": "Manglish",
+      "expected": "mobile",
+      "baseline": "mobile",
+      "result": "mobile"
+    },
+    {
+      "query": "Does the assistant speak Malayalam?",
+      "language": "English",
+      "expected": "assistant",
+      "baseline": "assistant",
+      "result": "assistant"
+    },
+    {
+      "query": "മലയാളത്തിൽ ചാറ്റ് ചെയ്യാമോ?",
+      "language": "മലയാളം",
+      "expected": "assistant",
+      "baseline": "",
+      "result": "assistant"
+    },
+    {
+      "query": "malayalathil chat cheyyamo",
+      "language": "Manglish",
+      "expected": "assistant",
+      "baseline": "",
+      "result": "assistant"
+    }
+  ]
+}
